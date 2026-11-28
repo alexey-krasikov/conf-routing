@@ -4,7 +4,7 @@
   "tag": null
  },
  "geoip": {
-  "sha256": "b619b54bfd26ae5faf706c910ef159dee1e291092334babeb5b0cbffa2ff8af3",
+  "sha256": "842bbcd71adcad8e2ca5018e66512e933bb58d4a08c813acda7a6e0fd8e2057b",
   "tag": null
  },
  "files": {
@@ -27,6 +27,6 @@
   "geosite-pinterest.list": 50,
   "geosite-faceit.list": 2,
   "geoip-private.list": 27,
-  "geoip-direct.list": 36481
+  "geoip-direct.list": 36494
  }
 }
