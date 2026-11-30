@@ -1,6 +1,6 @@
 # conf-routing | geoip:direct -> DIRECT
-# source: roscomvpn-geoip (a91b8e39e9038547…)
-# rules: 36568
+# source: roscomvpn-geoip (62624f350bee54ed…)
+# rules: 36569
 IP-CIDR,2.26.8.0/24
 IP-CIDR,2.26.10.0/24
 IP-CIDR,2.26.89.0/24
@@ -36521,6 +36521,7 @@ IP-CIDR6,2a0c:4481:2::/48
 IP-CIDR6,2a0c:4481:8::/48
 IP-CIDR6,2a0d:d6c0::/31
 IP-CIDR6,2a0d:d6c7:10::/47
+IP-CIDR6,2a0d:d6c7:12::/48
 IP-CIDR6,2a0d:d6c7:14::/47
 IP-CIDR6,2a0e:fd80::/37
 IP-CIDR6,2a0e:fd80:800::/39
