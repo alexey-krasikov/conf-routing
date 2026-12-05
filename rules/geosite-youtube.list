@@ -1,5 +1,5 @@
 # conf-routing | geosite:youtube -> PROXY
-# source: roscomvpn-geosite (6fadc9298116c552…)
+# source: roscomvpn-geosite (e0677a9d8e8cda81…)
 # rules: 177
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com

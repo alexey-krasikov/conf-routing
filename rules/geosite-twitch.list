@@ -1,5 +1,5 @@
 # conf-routing | geosite:twitch -> PROXY
-# source: roscomvpn-geosite (6fadc9298116c552…)
+# source: roscomvpn-geosite (e0677a9d8e8cda81…)
 # rules: 40
 DOMAIN-SUFFIX,d13j2sbsb4ncgj.cloudfront.net
 DOMAIN-SUFFIX,d186rixkn5ruba.cloudfront.net

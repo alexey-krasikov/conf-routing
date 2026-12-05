@@ -1,5 +1,5 @@
 # conf-routing | geosite:category-ru -> DIRECT
-# source: roscomvpn-geosite (6fadc9298116c552…)
+# source: roscomvpn-geosite (e0677a9d8e8cda81…)
 # rules: 60
 DOMAIN-SUFFIX,2ip.ru
 DOMAIN-SUFFIX,alefbank.com

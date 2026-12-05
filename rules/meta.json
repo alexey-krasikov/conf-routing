@@ -1,6 +1,6 @@
 {
  "geosite": {
-  "sha256": "6fadc9298116c5523b1e3cfa46c6c5fed5a218b9b6365be831e358f4823ea464",
+  "sha256": "e0677a9d8e8cda8190490edcb5045f23734cc27cba7de229d83bea7aa0fe429f",
   "tag": null
  },
  "geoip": {
@@ -19,7 +19,7 @@
   "geosite-category-ru.list": 60,
   "geosite-whitelist.list": 465,
   "geosite-apple.list": 92,
-  "geosite-epicgames.list": 27,
+  "geosite-epicgames.list": 26,
   "geosite-riot.list": 54,
   "geosite-escapefromtarkov.list": 4,
   "geosite-steam.list": 40,

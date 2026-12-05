@@ -1,8 +1,7 @@
 # conf-routing | geosite:epicgames -> DIRECT
-# source: roscomvpn-geosite (6fadc9298116c552…)
-# rules: 27
+# source: roscomvpn-geosite (e0677a9d8e8cda81…)
+# rules: 26
 DOMAIN-SUFFIX,3lateral.com
-DOMAIN-SUFFIX,artstation.com
 DOMAIN-SUFFIX,battlebreakers.com
 DOMAIN-SUFFIX,capturingreality.com
 DOMAIN-SUFFIX,cubicmotion.com
