@@ -1,5 +1,5 @@
 # conf-routing | geoip:private -> DIRECT
-# source: roscomvpn-geoip (c9da7e6ef52c1ddf…)
+# source: roscomvpn-geoip (5fe858948f9f9b1c…)
 # rules: 27
 IP-CIDR,10.0.0.0/8
 IP-CIDR,100.64.0.0/10
